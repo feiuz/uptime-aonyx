@@ -31,11 +31,6 @@ sites:
     # 302 vers /outpost.goauthentik.io/start = la chaîne SSO répond
     expectedStatusCodes: [200, 302]
 
-  - name: Control plane (manager)
-    url: https://manager.aonyx.site
-    # Authentik forward_auth → 302 vers /outpost.goauthentik.io/start
-    expectedStatusCodes: [200, 302]
-
   # ----------------------------------------------------------
   # Health endpoint d'agrégation (bastion Apache + mod_php)
   # Cert Let's Encrypt installé le 2026-05-26 → switch HTTPS.
