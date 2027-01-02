@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/aonyx.site.ico",
     "slug": "aonyx-hosting-commercial",
     "status": "down",
-    "uptime": "93.13%",
-    "uptimeDay": "97.23%",
-    "uptimeWeek": "99.60%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "93.13%",
-    "time": 1606,
-    "timeDay": 369,
-    "timeWeek": 764,
-    "timeMonth": 900,
-    "timeYear": 1606,
+    "uptime": "92.94%",
+    "uptimeDay": "52.21%",
+    "uptimeWeek": "93.17%",
+    "uptimeMonth": "98.43%",
+    "uptimeYear": "92.94%",
+    "time": 1600,
+    "timeDay": 48,
+    "timeWeek": 676,
+    "timeMonth": 875,
+    "timeYear": 1600,
     "dailyMinutesDown": {
       "2026-05-26": 1224,
       "2026-05-25": 1440,
@@ -45,7 +45,8 @@
       "2026-08-27": 677,
       "2026-09-26": 40,
       "2026-09-25": 101,
-      "2027-01-01": 40
+      "2027-01-02": 340,
+      "2027-01-01": 348
     }
   },
   {
@@ -54,16 +55,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/aonyx.fr.ico",
     "slug": "aonyx-vitrine-fr",
     "status": "down",
-    "uptime": "94.68%",
-    "uptimeDay": "97.25%",
-    "uptimeWeek": "99.61%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "94.68%",
-    "time": 1407,
-    "timeDay": 170,
-    "timeWeek": 329,
-    "timeMonth": 369,
-    "timeYear": 1407,
+    "uptime": "94.48%",
+    "uptimeDay": "52.22%",
+    "uptimeWeek": "93.17%",
+    "uptimeMonth": "98.43%",
+    "uptimeYear": "94.48%",
+    "time": 1401,
+    "timeDay": 62,
+    "timeWeek": 298,
+    "timeMonth": 360,
+    "timeYear": 1401,
     "dailyMinutesDown": {
       "2026-05-28": 823,
       "2026-05-27": 71,
@@ -87,7 +88,8 @@
       "2026-08-20": 791,
       "2026-08-23": 146,
       "2026-08-27": 677,
-      "2027-01-01": 40
+      "2027-01-02": 340,
+      "2027-01-01": 348
     }
   },
   {
@@ -96,16 +98,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/account.aonyx.site.ico",
     "slug": "espace-client",
     "status": "down",
-    "uptime": "94.43%",
-    "uptimeDay": "97.26%",
-    "uptimeWeek": "99.61%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "94.43%",
-    "time": 1978,
-    "timeDay": 334,
-    "timeWeek": 792,
-    "timeMonth": 919,
-    "timeYear": 1978,
+    "uptime": "94.24%",
+    "uptimeDay": "52.24%",
+    "uptimeWeek": "93.18%",
+    "uptimeMonth": "98.43%",
+    "uptimeYear": "94.24%",
+    "time": 1970,
+    "timeDay": 47,
+    "timeWeek": 720,
+    "timeMonth": 893,
+    "timeYear": 1970,
     "dailyMinutesDown": {
       "2026-05-23": 125,
       "2026-05-24": 48,
@@ -135,7 +137,8 @@
       "2026-08-27": 677,
       "2026-09-26": 40,
       "2026-09-25": 100,
-      "2027-01-01": 39
+      "2027-01-02": 340,
+      "2027-01-01": 348
     }
   },
   {
@@ -144,11 +147,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.aonyx.site.ico",
     "slug": "sso-authentik",
     "status": "down",
-    "uptime": "88.92%",
+    "uptime": "88.74%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "61.27%",
-    "uptimeYear": "88.92%",
+    "uptimeMonth": "59.79%",
+    "uptimeYear": "88.74%",
     "time": 3460,
     "timeDay": 0,
     "timeWeek": 0,
@@ -188,7 +191,8 @@
       "2026-08-27": 677,
       "2026-10-25": 42,
       "2026-10-24": 46,
-      "2027-01-01": 1132,
+      "2027-01-02": 340,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -208,14 +212,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "edge-bastion-pi-100",
     "status": "down",
-    "uptime": "93.74%",
-    "uptimeDay": "95.03%",
-    "uptimeWeek": "87.97%",
-    "uptimeMonth": "92.66%",
-    "uptimeYear": "93.74%",
+    "uptime": "93.55%",
+    "uptimeDay": "52.60%",
+    "uptimeWeek": "81.88%",
+    "uptimeMonth": "91.18%",
+    "uptimeYear": "93.55%",
     "time": 435,
-    "timeDay": 328,
-    "timeWeek": 441,
+    "timeDay": 0,
+    "timeWeek": 440,
     "timeMonth": 452,
     "timeYear": 435,
     "dailyMinutesDown": {
@@ -254,7 +258,8 @@
       "2026-12-27": 394,
       "2026-12-29": 456,
       "2026-12-30": 256,
-      "2027-01-01": 71
+      "2027-01-01": 380,
+      "2027-01-02": 340
     }
   },
   {
@@ -263,14 +268,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "cluster-aonyx-105",
     "status": "down",
-    "uptime": "16.03%",
-    "uptimeDay": "95.70%",
-    "uptimeWeek": "88.25%",
+    "uptime": "16.00%",
+    "uptimeDay": "52.93%",
+    "uptimeWeek": "82.12%",
     "uptimeMonth": "35.76%",
-    "uptimeYear": "16.03%",
+    "uptimeYear": "16.00%",
     "time": 1971,
-    "timeDay": 294,
-    "timeWeek": 425,
+    "timeDay": 0,
+    "timeWeek": 422,
     "timeMonth": 1461,
     "timeYear": 1971,
     "dailyMinutesDown": {
@@ -473,7 +478,8 @@
       "2026-12-27": 389,
       "2026-12-29": 452,
       "2026-12-30": 251,
-      "2027-01-01": 61
+      "2027-01-01": 370,
+      "2027-01-02": 340
     }
   },
   {
@@ -482,14 +488,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "cluster-minecraft-location-5",
     "status": "down",
-    "uptime": "17.00%",
-    "uptimeDay": "96.37%",
-    "uptimeWeek": "88.54%",
+    "uptime": "16.97%",
+    "uptimeDay": "53.27%",
+    "uptimeWeek": "82.36%",
     "uptimeMonth": "35.14%",
-    "uptimeYear": "17.00%",
+    "uptimeYear": "16.97%",
     "time": 1912,
-    "timeDay": 304,
-    "timeWeek": 437,
+    "timeDay": 0,
+    "timeWeek": 436,
     "timeMonth": 1467,
     "timeYear": 1912,
     "dailyMinutesDown": {
@@ -697,7 +703,8 @@
       "2026-12-27": 384,
       "2026-12-29": 447,
       "2026-12-30": 246,
-      "2027-01-01": 53
+      "2027-01-01": 361,
+      "2027-01-02": 340
     }
   },
   {
@@ -706,14 +713,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "cluster-aonyx-sites-205",
     "status": "down",
-    "uptime": "17.15%",
-    "uptimeDay": "97.05%",
-    "uptimeWeek": "88.83%",
+    "uptime": "17.11%",
+    "uptimeDay": "53.61%",
+    "uptimeWeek": "82.60%",
     "uptimeMonth": "36.01%",
-    "uptimeYear": "17.15%",
+    "uptimeYear": "17.11%",
     "time": 1942,
-    "timeDay": 306,
-    "timeWeek": 424,
+    "timeDay": 0,
+    "timeWeek": 418,
     "timeMonth": 1448,
     "timeYear": 1942,
     "dailyMinutesDown": {
@@ -919,7 +926,8 @@
       "2026-12-27": 379,
       "2026-12-29": 442,
       "2026-12-30": 242,
-      "2027-01-01": 43
+      "2027-01-01": 351,
+      "2027-01-02": 340
     }
   },
   {
@@ -928,14 +936,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "cluster-aonyx-sites-clstr2-206",
     "status": "down",
-    "uptime": "17.18%",
-    "uptimeDay": "97.72%",
-    "uptimeWeek": "89.12%",
+    "uptime": "17.14%",
+    "uptimeDay": "53.95%",
+    "uptimeWeek": "82.84%",
     "uptimeMonth": "36.13%",
-    "uptimeYear": "17.18%",
+    "uptimeYear": "17.14%",
     "time": 1900,
-    "timeDay": 301,
-    "timeWeek": 422,
+    "timeDay": 0,
+    "timeWeek": 417,
     "timeMonth": 1446,
     "timeYear": 1900,
     "dailyMinutesDown": {
@@ -1141,7 +1149,8 @@
       "2026-12-27": 374,
       "2026-12-29": 437,
       "2026-12-30": 237,
-      "2027-01-01": 33
+      "2027-01-01": 341,
+      "2027-01-02": 340
     }
   },
   {
@@ -1150,14 +1159,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "cluster-aonyx-sites-clstr3-207",
     "status": "down",
-    "uptime": "17.24%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "89.65%",
+    "uptime": "17.21%",
+    "uptimeDay": "54.28%",
+    "uptimeWeek": "83.21%",
     "uptimeMonth": "36.65%",
-    "uptimeYear": "17.24%",
+    "uptimeYear": "17.21%",
     "time": 1902,
-    "timeDay": 308,
-    "timeWeek": 441,
+    "timeDay": 0,
+    "timeWeek": 434,
     "timeMonth": 1455,
     "timeYear": 1902,
     "dailyMinutesDown": {
@@ -1360,7 +1369,8 @@
       "2026-12-27": 370,
       "2026-12-29": 432,
       "2026-12-30": 232,
-      "2027-01-01": 10
+      "2027-01-02": 340,
+      "2027-01-01": 318
     }
   },
   {
@@ -1369,14 +1379,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "cluster-aonyx-sites-clstr4-208",
     "status": "down",
-    "uptime": "17.27%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "89.84%",
+    "uptime": "17.24%",
+    "uptimeDay": "54.62%",
+    "uptimeWeek": "83.41%",
     "uptimeMonth": "36.76%",
-    "uptimeYear": "17.27%",
+    "uptimeYear": "17.24%",
     "time": 1914,
-    "timeDay": 302,
-    "timeWeek": 437,
+    "timeDay": 0,
+    "timeWeek": 432,
     "timeMonth": 1566,
     "timeYear": 1914,
     "dailyMinutesDown": {
@@ -1578,7 +1588,8 @@
       "2026-12-27": 365,
       "2026-12-29": 427,
       "2026-12-30": 227,
-      "2027-01-01": 5
+      "2027-01-02": 340,
+      "2027-01-01": 313
     }
   },
   {
@@ -1587,14 +1598,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.aonyx.dev.ico",
     "slug": "stockage-nas-pi-120",
     "status": "down",
-    "uptime": "17.31%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "90.03%",
+    "uptime": "17.27%",
+    "uptimeDay": "54.96%",
+    "uptimeWeek": "83.60%",
     "uptimeMonth": "36.82%",
-    "uptimeYear": "17.31%",
+    "uptimeYear": "17.27%",
     "time": 1909,
-    "timeDay": 296,
-    "timeWeek": 416,
+    "timeDay": 0,
+    "timeWeek": 407,
     "timeMonth": 1450,
     "timeYear": 1909,
     "dailyMinutesDown": {
@@ -1796,7 +1807,8 @@
       "2026-12-27": 360,
       "2026-12-29": 423,
       "2026-12-30": 222,
-      "2027-01-01": 0
+      "2027-01-02": 340,
+      "2027-01-01": 308
     }
   }
 ]
